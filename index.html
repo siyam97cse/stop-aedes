@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+<!-- Header Section -->
+    <header class="navbar">
+  <div class="logo">
+    <img src="images/d-w-2-removebg.png" alt="Stop Aedes">
+    <h1>StopAedes</h1>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="/">Home</a></li>
+      <li><a href="/report">Report</a></li>
+      <li><a href="/information">Information</a></li>
+      <li><a href="/dashboard" class="dashboard-link">Dashboard</a></li>
+    </ul>
+    <div class="auth-buttons">
+      <button class="btn login-btn">Login</button>
+      <button class="btn register-btn">Register</button>
+    </div>
+  </nav>
+</header>
+</head>
+<body>
+    <!-- Hero Section -->
+     <section class="hero">
+  <div class="hero-content">
+    <h2>Help Stop Dengue in Our Community</h2>
+    <p>Report mosquito breeding sites near you and help prevent dengue outbreaks.</p>
+    <button class="btn report-cta">Report Aedes Larva Now</button>
+    <div class="stats">
+      <div class="stat-item">
+        <span class="stat-number">1,245</span>
+        <span class="stat-label">Reports Resolved</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-image">
+    <img src="images/d-w-1.webp" alt="Mosquito prevention">
+  </div>
+</section>
+<!-- Reporting Form -->
+<div class="report-modal">
+  <h3>Report Aedes Larva Sighting</h3>
+  <form id="report-form">
+    <div class="form-group">
+      <label for="photo">Upload Photo</label>
+      <input type="file" id="photo" accept="image/*" capture="camera">
+      <div class="photo-preview"></div>
+    </div>
+    
+    <div class="form-group">
+      <label for="location">Location</label>
+      <input type="text" id="location" placeholder="Enter address or click on map">
+      <div class="map-container"></div>
+    </div>
+    
+    <div class="form-group">
+      <label for="notes">Additional Notes</label>
+      <textarea id="notes" placeholder="Describe the breeding site..."></textarea>
+    </div>
+    
+    <button type="submit" class="btn submit-report">Submit Report</button>
+  </form>
+</div>
+<!-- Info Sec -->
+<section class="info-section">
+  <h2>Dengue Information</h2>
+  
+  <div class="info-cards">
+    <div class="info-card">
+      <h3>What is Dengue?</h3>
+      <p>Dengue is a mosquito-borne viral infection causing flu-like illness that can develop into severe dengue.</p>
+    </div>
+    
+    <div class="info-card">
+      <h3>Prevention Tips</h3>
+      <ul>
+        <li>Remove standing water</li>
+        <li>Use mosquito repellent</li>
+        <li>Wear protective clothing</li>
+      </ul>
+    </div>
+    
+    <div class="info-card">
+      <h3>Symptoms</h3>
+      <ul>
+        <li>High fever</li>
+        <li>Severe headache</li>
+        <li>Pain behind the eyes</li>
+        <li>Muscle and joint pain</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- User dashboard -->
+ <div class="dashboard">
+  <div class="sidebar">
+    <ul>
+      <li class="active">My Reports</li>
+      <li>Profile</li>
+      <li>Notifications</li>
+      <!-- Admin/worker specific items -->
+    </ul>
+  </div>
+  
+  <div class="main-content">
+    <h2>My Reports</h2>
+    <div class="report-card">
+      <div class="report-status pending">Pending</div>
+      <div class="report-image"></div>
+      <div class="report-details">
+        <h3>Report #1234</h3>
+        <p>Location: Road-14, Sector-6, Uttara</p>
+        <p>Submitted: 2 days ago</p>
+      </div>
+    </div>
+    
+    <div class="report-card">
+      <div class="report-status resolved">Resolved</div>
+      <div class="report-image"></div>
+      <div class="report-details">
+        <h3>Report #1233</h3>
+        <p>Location: Road-12, Sector-4, Uttara</p>
+        <p>Submitted: 1 week ago</p>
+        <button class="btn review-btn">Leave Review</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Footer -->
+ <footer>
+  <div class="footer-content">
+    <div class="footer-section">
+      <h4>Contact Health Department</h4>
+      <p>Email: aedes-report@health.gov</p>
+      <p>Hotline: 1800-STOP-AEDES</p>
+    </div>
+    
+    <div class="footer-section">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="/about">About Us</a></li>
+        <li><a href="/privacy">Privacy Policy</a></li>
+        <li><a href="/faq">FAQ</a></li>
+      </ul>
+    </div>
+  </div>
+  
+  <div class="copyright">
+    <p>&copy; 2023 StopAedes Initiative. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
